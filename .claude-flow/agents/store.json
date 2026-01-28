@@ -1,0 +1,47 @@
+{
+  "agents": {
+    "agent-1769606011356-anrif3": {
+      "agentId": "agent-1769606011356-anrif3",
+      "agentType": "coder",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "task": "Enhance /home/user/ai-sales/src/engines/QualificationEngine.js: Implement continuous intent inference with LLM analysis, dynamic prioritization based on Expected Value (EV = deal_size × win_probability / effort), conversation-level understanding extracting signals from chat/email/call transcripts, and outcome-based learning. Output decisions (route_to_senior_ae, route_to_ae, route_to_sdr, conversational_qualification, nurture_automatically, disqualify) with explanations, not scores. Add thresholds: high_intent>=0.75, medium_intent>=0.45, low_intent>=0.20. Generate human-readable explanations for every decision."
+      },
+      "createdAt": "2026-01-28T13:13:31.370Z",
+      "model": "opus",
+      "modelRoutedBy": "router"
+    },
+    "agent-1769606037612-74s1h5": {
+      "agentId": "agent-1769606037612-74s1h5",
+      "agentType": "coder",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "task": "Enhance /home/user/ai-sales/src/engines/LearningLoop.js: Implement continuous improvement system. Learn: which signals matter for THIS company (not universal), which industries convert, which messaging correlates with wins, which reps close which leads best. Collect outcomes from past 30 days, analyze signal correlations (won vs lost), calculate lift for each signal (won_rate/lost_rate), update weights only if significant (lift > 20%), normalize weights. Rep feedback types: great_fit, bad_lead, wrong_timing, converted. Every rep interaction becomes training data. Schedule: full cycle daily at 2AM, quick updates hourly."
+      },
+      "createdAt": "2026-01-28T13:13:57.625Z",
+      "model": "opus",
+      "modelRoutedBy": "router"
+    },
+    "agent-1769606037631-l82r8p": {
+      "agentId": "agent-1769606037631-l82r8p",
+      "agentType": "coder",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic",
+        "task": "Build React components in /home/user/ai-sales/frontend/src: (1) For Sales Reps - LeadPriority component with ranked, explained priorities, 'Why this lead matters' section, suggested first message, context summary before outreach. (2) For Sales Leaders - PipelineQuality dashboard with metrics, RepUtilization showing efficiency, SLAAdherence tracking, WastedTimeAnalysis. (3) For Marketing - CampaignAttribution showing which campaigns produce real pipeline, ICPDriftDetection, SignalQualityDiagnostics. Use Tailwind CSS, Chart.js for visualizations, real-time updates via Socket.io."
+      },
+      "createdAt": "2026-01-28T13:13:57.644Z",
+      "model": "sonnet",
+      "modelRoutedBy": "router"
+    }
+  },
+  "version": "3.0.0"
+}

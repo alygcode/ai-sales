@@ -1,0 +1,14 @@
+{
+  "totalDecisions": 3,
+  "modelDistribution": {
+    "haiku": 0,
+    "sonnet": 0,
+    "opus": 3,
+    "inherit": 0
+  },
+  "avgComplexity": 0.5518677735766343,
+  "avgConfidence": 0.5608502623900352,
+  "circuitBreakerTrips": 0,
+  "lastUpdated": "2026-01-28T13:13:57.644Z",
+  "learningHistory": []
+}
